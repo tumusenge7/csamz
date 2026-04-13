@@ -1,0 +1,17 @@
+# For React app
+/node_modules
+/build
+/.env
+.DS_Store
+
+# For Node.js app
+/node_modules
+/dist
+.env
+.logs
+npm-debug.log*
+
+# General
+*.log
+.idea/
+.vscode/
